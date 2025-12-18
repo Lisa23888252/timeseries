@@ -1,0 +1,7 @@
+,1 Type of sale::Total_mortgage_sales,1 Type of sale::Direct,1 Type of sale::Intermediary,1 Type of sale::Total,1 Type of sale::Advised_sale__b_,1 Type of sale::Non-advised_sale
+1 Type of sale::Total_mortgage_sales,1.0,0.9800127985596847,,,,
+1 Type of sale::Direct,0.9800127985596847,1.0,,,,
+1 Type of sale::Intermediary,,,1.0,0.994419932935179,0.9999611209085815,0.9447561566314169
+1 Type of sale::Total,,,0.994419932935179,1.0,0.9934510268668864,0.9740625659018076
+1 Type of sale::Advised_sale__b_,,,0.9999611209085815,0.9934510268668864,1.0,0.9418291225261103
+1 Type of sale::Non-advised_sale,,,0.9447561566314169,0.9740625659018076,0.9418291225261103,1.0
